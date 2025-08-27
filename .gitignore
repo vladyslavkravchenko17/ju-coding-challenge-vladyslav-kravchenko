@@ -1,0 +1,10 @@
+# Gradle build directories
+/build
+/.gradle
+!gradle-wrapper.jar
+
+# Intellij IDEA
+.idea
+*.iml
+*.iws
+*.ipr
